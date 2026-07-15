@@ -1,0 +1,6 @@
+{
+  "name": "Konfigurator Pan Mixer K300",
+  "description": "Kalkulator spesifikasi mekanis, konstruksi pelat baja, dan spesifikasi powertrain mesin Pan Mixer K300 secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
